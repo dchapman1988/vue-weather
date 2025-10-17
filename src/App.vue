@@ -124,12 +124,12 @@ export default {
       if (saved) {
         const cityNames = JSON.parse(saved)
         cityNames.forEach(name => {
-          const city = {
+          const city = reactive({
             id: Date.now() + Math.random(),
             name: name,
             loading: true,
             weather: null
-          }
+          })
           cities.value.push(city)
           fetchWeather(city)
         })
