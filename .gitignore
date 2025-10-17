@@ -1,0 +1,70 @@
+# Vue/Node
+node_modules/
+dist/
+dist-ssr/
+*.local
+.DS_Store
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+.env.production
+
+# Build files
+*.tsbuildinfo
+.vite/
+.nuxt/
+.cache/
+
+# Testing
+coverage/
+*.lcov
+.nyc_output/
+
+# Vim
+*.swp
+*.swo
+*.swn
+*.swm
+*~
+.*.swp
+.*.swo
+.*.swn
+.*.swm
+Session.vim
+Sessionx.vim
+.netrwhist
+tags
+.vim/
+.vimrc.local
+
+# IDE - VSCode (in case you ever open it there)
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Package manager locks (keep only the one you use)
+# Uncomment the ones you DON'T use:
+# package-lock.json  # keep if using npm
+# yarn.lock         # keep if using yarn  
+# pnpm-lock.yaml    # keep if using pnpm
