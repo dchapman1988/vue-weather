@@ -1,0 +1,7 @@
+// Configuration file for environment variables
+// Copy this file to config.js and replace 'YOUR_API_KEY_HERE' with your actual OpenWeatherMap API key
+// Get your key from: https://openweathermap.org/api
+
+window.ENV = {
+  OPENWEATHER_API_KEY: 'YOUR_API_KEY_HERE'
+};
